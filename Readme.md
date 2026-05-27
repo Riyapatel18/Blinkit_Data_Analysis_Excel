@@ -86,6 +86,7 @@ This project helps businesses:
 
 ## Dashboard Preview
 
+<img width="1435" height="652" alt="EXCEL_maT5DNrJmo" src="https://github.com/user-attachments/assets/99c8eafc-e5bd-42db-9719-37ce4af3379c" />
 
 
 ---
